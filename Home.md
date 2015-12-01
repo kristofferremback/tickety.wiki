@@ -16,7 +16,7 @@ The system will replace a current _solution_ where the operators open and modify
 
 A simple login form, initially containing only an email field which will create a user if it doesn't exist. This could be centered semi-wide input matched with a login button. Possibly with some short, welcoming text.
 
-[Details for login here](link_to_login)
+[Details for login here](https://github.com/Kugghuset/customer-engine/wiki/Login)
 
 ### Dashboard
 
@@ -24,7 +24,7 @@ I'm proposing a card-based design, similar to that of the [customer's branch pag
 
 Status of previous tickets should be editable.
 
-[Details for dashboard here](link_to_dashboard)
+[Details for dashboard here](https://github.com/Kugghuset/customer-engine/wiki/Dashboard)
 
 ### Create ticket
 
@@ -32,5 +32,5 @@ I suggest using the left side of the screen (possibly similar to the customer's 
 
 A timer should be present as well, which possibly can be edited (start and end time would be editable).
 
-[Details for create ticket here](link_to_creat_ticket)
+[Details for create ticket here](https://github.com/Kugghuset/customer-engine/wiki/Create-ticket)
 
